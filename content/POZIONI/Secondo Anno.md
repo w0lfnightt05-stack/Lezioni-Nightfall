@@ -89,7 +89,6 @@ Procedimento
 10. Aggiungere la seconda Boccetta Vuota.
     
 11. Estrarre la pozione.
-    
 
  Punto di controllo
 
