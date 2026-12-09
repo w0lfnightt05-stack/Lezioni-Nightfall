@@ -12,3 +12,10 @@ Acqua distillata, poi 4 foglie, acendi fuoco fiamma bassa, attendi tra 8 e 30 se
 Ingredienti: Acqua distillata, 2 cipolle puzzona, 1 starnutina, 1 boccetta vuota
 
 Procedimento: acqua distillata, 2 cipolle puzzone, fuoco alto, mescolare orario, attendere tra 3 e 14 secondi, aggiungere starnutina, spegnere fuoco, boccetta vuota, estrarre
+
+## Pozione Rimpicciolente
+Antico preparato destinato a ridurre notevolmente le dimensioni. Opposta a quella gonfiante.
+
+Ingredienti: 1 acqua distillata, 2 fichi grinzosi, 1 ruta, 1 boccetta vuota. 
+
+Procedimento: acqua distillata, 2 fichi grinzosi, fiamma bassa, mescolare antiorario, attendere tra i 3 e i 14 secondi, ruta, spegni fuoco, boccetta vuota, estrarre

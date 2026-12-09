@@ -14,8 +14,19 @@ In base ai loro gesti, possiamo capire in che zona siamo. magari se mangia siamo
 
 ## Fwooper
 
-Tripla x
+Classificazione: Tripla x
 
-E' originario dell'africa, piumaggio vistoso che puo' avere diverse colorazioni. Arancioni, verdi, gialli, rosa. 
+E' originario dell'africa, piumaggio vistoso che puo' avere diverse colorazioni. Arancioni, verdi, gialli, rosa. Il suo canto potrebbe portare alla pazzia.
 
+(Non Finita)
 
+## Ippogrifo
+
+Classificazione: 3x
+
+Corpo equino, un becco, ali piumate e zampe anteriori di aquila. Alimentazione: insettivori e piccoli animali, anche piccole carcasse. Depone uova e necessita di spazio e tranquillita'. Comportamento molto fiero e sensibile all'atteggiamento di chi ha davanti. Pericolo: Forza fisica, capcacita' di volo e artigli. Inchino virtuoso in rispetto della creatura. Se ricambia, possiamo proseguire, altrimenti basta. 
+
+Domande
+1) Ricambia l'inchino, ma poi e' irrequieto, spalanca le ali e si alza sulle zampe anteriori. Possiamo proseguire? No ovviamente, non possiamo proseguire, meglio tornare indietro. 
+2) Quale rischio principale di Ippogrifo e Fwooper? Ippogrifo artigli e becco, Fwooper canto
+3) Perche' ci inchiniamo davanti ad un ippogrifo? 

@@ -21,3 +21,11 @@ Domande:
 2) Perche' e' importante valutare l'ambiente circostante prima di lanciare fireball? 
 
 Durante il tragitto, la palla mantiene le sue caratteristiche, non le perde. 
+
+
+## Fireball 2 parte (Da Lezione)
+
+3 elementi fondamentali: La forma che appare durante l'esecuzione, la posizione dove si trova rispetto all'esecutore, le azioni osservate ovvero cio' che accade durante l'esecuzione.
+
+Quali sono i 3 elementi da considerare durante l'incanto? il luogo, puo' provocare ustioni, +
+
