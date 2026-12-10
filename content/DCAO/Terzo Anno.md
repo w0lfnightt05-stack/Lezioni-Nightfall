@@ -29,3 +29,12 @@ Durante il tragitto, la palla mantiene le sue caratteristiche, non le perde.
 
 Quali sono i 3 elementi da considerare durante l'incanto? il luogo, puo' provocare ustioni, +
 
+
+## Confringo (Da Lezione)
+
+(Insegnata ad Incantesimi [[INCANTESIMI/Terzo Anno|Terzo Anno]] )E' classificato come una Maledizione, Maledizione Esplosiva. Deriva dal latino e significa distruggere. La sua prima caratteristica e' la forza esplosiva. Anche bersagli al di fuori del bersaglio iniziale. 
+
+Domande
+1) Cosa rende un incantesimo piu' difficile da gestire oltre al primo bersaglio? Le conseguenze e l'ambiente circostante
+Errore confondere Confringo con Bombarda o Reducto, e' importante saperli riconoscere. Confringo e' offensivo
+2) Il controincantesimo di Confringo? Protego
