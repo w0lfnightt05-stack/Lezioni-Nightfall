@@ -30,3 +30,14 @@ Domande
 1) Ricambia l'inchino, ma poi e' irrequieto, spalanca le ali e si alza sulle zampe anteriori. Possiamo proseguire? No ovviamente, non possiamo proseguire, meglio tornare indietro. 
 2) Quale rischio principale di Ippogrifo e Fwooper? Ippogrifo artigli e becco, Fwooper canto
 3) Perche' ci inchiniamo davanti ad un ippogrifo? 
+
+
+## Foresta Proibita
+
+Un troll poco intelligente e' comunque facile da affrontare? No
+
+Acromantule 8 occhi, le zampe fino a 4 metri e mezzo, scavare buche e sorprendere da sotto. Vivono in colonie, terrore per il Basilisco. L'acromantula madre puo' colloquiare con un mago, ma non per questo e' piu' facile da sopravvivere. 
+
+Se Acromantula volesse parlare con noi, potremmo sentirci al sicuro? No ovviamente
+
+Goblin: esseri, non creature. Non si puo' applicare la classificazione classica. Molto intelligenti. Loro cultura privata, abili in metallurgia, magia senza bacchetta come gli Elfi. Puo' agire secondo interesse personale e idee ben dettagliate. 
